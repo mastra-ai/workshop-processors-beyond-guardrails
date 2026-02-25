@@ -1,0 +1,27 @@
+{
+  "name": "enterprise-pipeline",
+  "private": true,
+  "scripts": {
+    "dev": "PORT=4113 mastra dev"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@mastra/libsql": "latest",
+    "@mastra/observability": "latest",
+    "mastra": "latest",
+    "zod": "^3.25.76"
+  },
+  "pnpm": {
+    "overrides": {
+      "@mastra/core": "link:../mastra2/packages/core",
+      "@mastra/client-js": "link:../mastra2/client-sdks/client-js",
+      "@mastra/libsql": "link:../mastra2/stores/libsql",
+      "@mastra/observability": "link:../mastra2/observability/mastra",
+      "@mastra/evals": "link:../mastra2/packages/evals",
+      "mastra": "link:../mastra2/packages/cli"
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
