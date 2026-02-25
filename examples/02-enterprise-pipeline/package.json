@@ -11,17 +11,8 @@
     "mastra": "latest",
     "zod": "^3.25.76"
   },
-  "pnpm": {
-    "overrides": {
-      "@mastra/core": "link:../mastra2/packages/core",
-      "@mastra/client-js": "link:../mastra2/client-sdks/client-js",
-      "@mastra/libsql": "link:../mastra2/stores/libsql",
-      "@mastra/observability": "link:../mastra2/observability/mastra",
-      "@mastra/evals": "link:../mastra2/packages/evals",
-      "mastra": "link:../mastra2/packages/cli"
-    }
-  },
   "devDependencies": {
     "typescript": "^5.8.3"
-  }
+  },
+  "packageManager": "pnpm@10.30.1+sha512.3590e550d5384caa39bd5c7c739f72270234b2f6059e13018f975c313b1eb9fefcc09714048765d4d9efe961382c312e624572c0420762bdc5d5940cdf9be73a"
 }

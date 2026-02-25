@@ -14,9 +14,9 @@ A 45-minute hands-on workshop on [Mastra Processors](https://mastra.ai/docs/agen
 
 ```bash
 # Install dependencies for all examples
-cd examples/00-guardrails && pnpm i --ignore-workspace && cd ../..
-cd examples/01-beyond-guardrails && pnpm i --ignore-workspace && cd ../..
-cd examples/02-enterprise-pipeline && pnpm i --ignore-workspace && cd ../..
+cd examples/00-guardrails && pnpm i && cd ../..
+cd examples/01-beyond-guardrails && pnpm i && cd ../..
+cd examples/02-enterprise-pipeline && pnpm i && cd ../..
 
 # Start all three servers (ports 4111, 4112, 4113)
 ./start-all.sh
