@@ -185,6 +185,6 @@ pnpm dev                    # Studio at http://localhost:4113
 ## Resources
 
 - [Mastra Processors docs](https://mastra.ai/docs/agents/processors)
-- [Processor Workflows docs](https://mastra.ai/docs/agents/processor-workflows)
-- [Built-in Processors reference](https://mastra.ai/docs/agents/built-in-processors)
+- [Guardrails docs](https://mastra.ai/docs/agents/guardrails)
+- [Processor Interface reference](https://mastra.ai/reference/processors/processor-interface)
 - [Mastra GitHub](https://github.com/mastra-ai/mastra)
