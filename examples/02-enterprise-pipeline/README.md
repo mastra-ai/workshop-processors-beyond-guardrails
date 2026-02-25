@@ -46,7 +46,7 @@ A production-grade agent with layered defenses, conditional processing, and post
 ## Run
 
 ```bash
-pnpm i --ignore-workspace
+pnpm i
 pnpm dev
 # Studio opens at http://localhost:4113
 ```

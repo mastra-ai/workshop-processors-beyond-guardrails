@@ -17,7 +17,7 @@ Input safety checks using `processInput` and parallel processor workflows.
 ## Run
 
 ```bash
-pnpm i --ignore-workspace
+pnpm i
 pnpm dev
 # Studio opens at http://localhost:4111
 ```

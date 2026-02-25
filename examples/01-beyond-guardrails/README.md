@@ -20,7 +20,7 @@ Demonstrates every processor phase — not just input safety, but per-step intel
 ## Run
 
 ```bash
-pnpm i --ignore-workspace
+pnpm i
 pnpm dev
 # Studio opens at http://localhost:4112
 ```
