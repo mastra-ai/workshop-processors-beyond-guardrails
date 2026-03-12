@@ -147,6 +147,18 @@ body {
     pointer-events: none;
 }
 
+.topnav-logo {
+    margin-left: 1.5rem;
+    color: var(--text-dim);
+    display: flex;
+    align-items: center;
+}
+
+.topnav-logo svg {
+    height: 18px;
+    width: auto;
+}
+
 /* ===== Page Layout ===== */
 .page {
     display: block;
