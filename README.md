@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is archived and no longer maintained. For current Mastra workshops, see [mastra-ai/workshops](https://github.com/mastra-ai/workshops).
+
 # Guardrails and Beyond: Control the Agent Loop with Mastra Processors
 
 A 45-minute hands-on workshop on [Mastra Processors](https://mastra.ai/docs/agents/processors) — the middleware system that lets you intercept, modify, and control every phase of an AI agent's execution loop.
